@@ -1,0 +1,218 @@
+*{
+    a{
+        text-decoration: none;
+        color: #3e3d3d;
+    }
+}
+#S1{
+    background-color: #3b5d50;
+    padding: 20px 0;
+}
+.custom-navbar .navbar-brand {
+    font-size: 32px;
+    font-weight: 700;
+}
+.custom-navbar .navbar-brand span {
+     opacity: 0.5; 
+    }
+.custom-navbar .custom-navbar-nav li a {
+    color: #ffffff;
+    opacity: 0.4; 
+    }
+.custom-navbar .custom-navbar-nav li a:hover, 
+.custom-navbar .custom-navbar-nav li.active a {
+     opacity: 1; 
+    }
+.hero {
+    background: #3b5d50;
+    padding: calc(4rem - 30px) 0 0 0;
+}
+.hero h1 {
+     font-weight: 700; 
+     color: #ffffff; 
+     margin-bottom: 30px; 
+    }
+.hero p {
+     color: rgba(255, 255, 255, 0.5); 
+     margin-bottom: 30px; 
+    }
+.btn1{
+    background-color: rgb(203, 159, 2);
+}
+.hero .hero-img-wrap img {
+    position: relative;
+    top: 0; left: -20px;
+    z-index: 2;
+    max-width: 780px;
+}
+.hero .hero-img-wrap:after {
+    content: ""; position: absolute;
+    width: 255px; height: 217px;
+    background-image: url("../images/dots-light.svg");
+    background-size: contain; background-repeat: no-repeat;
+    right: 0;
+    top: 90px;
+}
+
+.products {
+     padding: 7rem 0; 
+    }
+.product-item {
+     position: relative; 
+     padding-bottom: 50px; 
+    }
+.product-item:hover .product-thumbnail {
+     transform: translateY(-20px); 
+     transition: 0.5s;
+    }
+.item:hover{
+    background-color: #e8e8e8f0;
+    transition: 0.5s;
+    border-radius: 20px;
+    padding: 20px;
+}
+.icon-cross {
+    width: 35px; 
+    height: 35px;
+    background: #2f2f2f; 
+    border-radius: 50%;
+    position: absolute; 
+    bottom: 10px; 
+    left: 87%;
+    transform: translateX(-50%);
+    margin: 25px auto 0 auto;
+}
+.why-us{
+     padding: 6rem 0; 
+    }
+.why-us .img-wrap img { 
+    border-radius: 19px; 
+}
+.feature .icon { 
+    display: inline-block; 
+    position: relative; 
+    margin-bottom: 18px;
+ }
+.feature .icon:before {
+    content: "";
+    width: 32px; 
+    height: 32px; 
+    position: absolute;
+    background: rgba(20, 33, 28, 0.2);
+    border-radius: 50%;
+    right: -9px;
+    bottom: 0;
+}
+.feature h3 {
+     font-size: 14px;
+     color: #2f2f2f;
+     }
+.feature p { 
+    font-size: 13px;
+    line-height: 23px; 
+    color: #756f6f;
+ }
+
+.carouselSec{
+    margin-bottom: 8%;
+    margin-top: 5%;
+}
+.carousel-control-prev-icon, .carousel-control-next-icon{
+    width: 50px;
+    height: 50px; 
+    background: #bac1bd;
+    border-radius: 50%;
+    text-align: center;
+    color: #363636;
+    font-size: 20px;
+    font-weight: bolder;
+}
+.pimg{
+    width: 130px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.blog {
+     padding: 6rem 0 12rem; 
+     background-color: #cfdcd8;
+    }
+.blog .post-entry .post-thumbnail img {
+     border-radius: 20px;
+      transition: 0.3s all ease;
+     }
+.blog .post-entry .post-content-entry h3 {
+     font-size: 16px;
+      font-weight: 600; 
+    }
+.more{
+    text-decoration: underline;
+}
+footer{
+     padding: 80px 0; 
+     background: #bcd0ca;
+     position: relative;
+    }
+footer a { 
+    text-decoration: none;
+     color: #2f2f2f;
+     }
+.simg{
+    width: 400px;
+    position: absolute;
+    top: -130px;
+    right: 0;
+}
+.second{
+    margin-top: 7%;
+}
+.third{
+    border-top: 1px solid #2f2f2f;
+}
+.fbtn{
+    background-color: #183229;
+    border: none;
+}
+.h1{
+    color: #162c24;
+}
+@media (max-width: 970px) {
+    .simg{
+        display: none;
+    }
+}
+.productsSec{
+    margin: 10% auto 15% auto;
+}
+.productsSec .icon-cross{
+    visibility: collapse;
+    opacity: 0;
+}
+.productsSec .product-item:hover .icon-cross{
+    visibility: visible;
+    bottom: 0;
+    opacity: 1;
+    transition: 0.5s;
+}
+.Team{
+    margin: 10% auto;
+}
+.serSec{
+    margin: 10% auto;
+}
+.blogSec{
+  margin: 10% auto;  
+}
+.cont{
+    padding: 10%; 
+    background-color: #d0ded8;
+}
+.tr1{
+    border-bottom: 1px solid rgb(30, 30, 30);
+}
+.cartSec{
+    margin: 10% auto;
+}
+.ThankSec{
+    padding: 8%;
+    background-color: #f3fffb;
+}
